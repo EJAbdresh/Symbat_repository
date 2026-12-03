@@ -2,7 +2,7 @@ import 'dotenv/config';
 import express, { type Request, type Response } from 'express';
 import path from 'path';
 import { createServer as createViteServer } from 'vite';
-import { mysqlService } from './server/mysqlService.ts';
+import { mysqlService } from './src/server/mysqlService.ts';
 
 const PORT = 3000;
 
