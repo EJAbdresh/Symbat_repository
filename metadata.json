@@ -1,0 +1,6 @@
+{
+  "name": "MySQL AdminPro",
+  "description": "MySQL деректер қорын, пайдаланушыларды, қол жеткізу құқықтарын, рөлдерді және жүйелік айнымалыларды басқаруға арналған кәсіби әкімшілік платформа.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
